@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimizing a Transformer Block under Model Parallelism · Chen Lu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+  /* Layout: one reading column (~68ch) with a sticky contents rail on wide screens; white page, black text. */
+  :root {
+    --bg: #ffffff;
+    --fg: #111111;
+    --muted: #5b5f66;
+    --rule: #e3e5e8;
+    --code-bg: #f4f5f7;
+    --accent: #1f4fd1;
+    --todo-bg: #fff3c4;
+    --todo-fg: #6b4e00;
+    --font-body: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color-scheme: light;
+  }
+  html { scroll-padding-top: 24px; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding-block: 48px 96px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  @media (min-width: 1000px) {
+    .shell { grid-template-columns: 220px minmax(0, 1fr); }
+  }
+
+  .home-link {
+    position: absolute;
+    top: 0;
+    right: max(0px, env(safe-area-inset-right, 0px));
+    padding: 0 20px;
+    font-size: 16px;
+    line-height: 48px;
+  }
+  @media (min-width: 1280px) {
+    .home-link { position: fixed; top: 32px; right: 8px; }
+  }
+
+  /* Contents rail */
+  nav.toc { display: none; }
+  @media (min-width: 1000px) {
+    nav.toc {
+      display: block;
+      position: sticky;
+      top: calc(env(safe-area-inset-top, 0px) + 32px);
+      align-self: start;
+      max-height: calc(100vh - 64px);
+      overflow-y: auto;
+      font-size: 13.5px;
+      line-height: 1.4;
+    }
+  }
+  nav.toc .label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 12px;
+  }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  nav.toc li.depth-3 { padding-left: 14px; }
+  nav.toc li.depth-4 { padding-left: 28px; }
+  nav.toc a { color: var(--muted); text-decoration: none; }
+  nav.toc a:hover, nav.toc a.active { color: var(--fg); }
+  nav.toc a.active { font-weight: 600; }
+
+  /* Article */
+  article { min-width: 0; max-width: 68ch; }
+  article > :first-child { margin-top: 0; }
+  h1, h2, h3, h4 {
+    font-weight: 600;
+    line-height: 1.25;
+    text-wrap: balance;
+    color: var(--fg);
+  }
+  h1 { font-size: 2.3rem; font-weight: 700; letter-spacing: -0.015em; margin: 0 0 0.6em; }
+  h2 {
+    font-size: 1.5rem;
+    margin: 2.4em 0 0.7em;
+    padding-top: 1.2em;
+    border-top: 1px solid var(--rule);
+  }
+  h3 { font-size: 1.2rem; margin: 2em 0 0.6em; }
+  h4 { font-size: 1.02rem; margin: 1.6em 0 0.5em; }
+  p { margin: 0 0 1.1em; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:focus-visible, nav.toc a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  strong { font-weight: 600; }
+
+  ul, ol { margin: 0 0 1.1em; padding-left: 1.4em; }
+  li { margin: 0.25em 0; }
+  li > ul, li > ol { margin: 0.25em 0 0.25em; }
+  li::marker { color: var(--muted); }
+
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.86em;
+    background: var(--code-bg);
+    padding: 0.1em 0.35em;
+    border-radius: 4px;
+    overflow-wrap: anywhere;
+  }
+  pre {
+    background: var(--code-bg);
+    padding: 14px 16px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 0.86rem;
+    line-height: 1.55;
+    margin: 0 0 1.3em;
+  }
+  pre code { background: none; padding: 0; font-size: inherit; overflow-wrap: normal; }
+
+  .table-wrap { overflow-x: auto; margin: 0 0 1.4em; }
+  table { border-collapse: collapse; font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 7px 14px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 600; border-bottom: 1.5px solid var(--fg); }
+
+  blockquote {
+    margin: 0 0 1.1em;
+    padding: 0 0 0 16px;
+    border-left: 3px solid var(--rule);
+    color: var(--muted);
+  }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.4em 0; }
+  img { max-width: 100%; height: auto; }
+
+  details {
+    margin: 0 0 1.3em;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 0 16px;
+  }
+  details[open] { padding-bottom: 4px; }
+  summary {
+    cursor: pointer;
+    list-style: none;
+    font-weight: 600;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::before {
+    content: "";
+    width: 0; height: 0;
+    border-left: 6px solid var(--fg);
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+    transition: transform 0.15s ease;
+  }
+  details[open] > summary::before { transform: rotate(90deg); }
+  details[open] > summary { border-bottom: 1px solid var(--rule); margin-bottom: 12px; }
+  summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  @media (prefers-reduced-motion: reduce) { summary::before { transition: none; } }
+
+  mark.todo {
+    background: var(--todo-bg);
+    color: var(--todo-fg);
+    font-weight: 600;
+    padding: 0.05em 0.3em;
+    border-radius: 3px;
+  }
+</style>
+</head>
+<body>
+
+<a class="home-link" href="./index.html">Home</a>
+<div class="shell">
+  <nav class="toc" aria-label="Contents">
+    <p class="label">Contents</p>
+    <ol id="toc-list"></ol>
+  </nav>
+  <article id="content">
+__CONTENT__
+  </article>
+</div>
+
+<script>
+  (function enhance() {
+    const content = document.getElementById("content");
+
+    // Wide tables scroll inside their own box.
+    content.querySelectorAll("table").forEach((t) => {
+      const wrap = document.createElement("div");
+      wrap.className = "table-wrap";
+      t.replaceWith(wrap);
+      wrap.appendChild(t);
+    });
+
+    // External links open in a new tab.
+    content.querySelectorAll('a[href^="http"]').forEach((a) => {
+      a.target = "_blank";
+      a.rel = "noopener";
+    });
+
+    // Highlight TODO markers in running text (not inside code).
+    const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT, {
+      acceptNode: (n) => (n.parentElement.closest("code, pre, mark") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
+    });
+    const hits = [];
+    while (walker.nextNode()) if (/TODO/.test(walker.currentNode.nodeValue)) hits.push(walker.currentNode);
+    const re = /(\[claude TODO\]:?|TODO:?)/g;
+    hits.forEach((node) => {
+      const frag = document.createDocumentFragment();
+      let last = 0;
+      node.nodeValue.replace(re, (m, _g, idx) => {
+        frag.append(node.nodeValue.slice(last, idx));
+        const mark = document.createElement("mark");
+        mark.className = "todo";
+        mark.textContent = m;
+        frag.append(mark);
+        last = idx + m.length;
+      });
+      frag.append(node.nodeValue.slice(last));
+      node.replaceWith(frag);
+    });
+
+    // Heading ids and the contents rail.
+    const used = new Set();
+    const tocList = document.getElementById("toc-list");
+    const heads = [...content.querySelectorAll("h2, h3, h4")];
+    heads.forEach((h) => {
+      let base = h.textContent.toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "section";
+      let id = base, i = 2;
+      while (used.has(id)) id = base + "-" + i++;
+      used.add(id);
+      h.id = id;
+      const li = document.createElement("li");
+      li.className = "depth-" + h.tagName[1];
+      const a = document.createElement("a");
+      a.href = "#" + id;
+      a.textContent = h.textContent;
+      li.appendChild(a);
+      tocList.appendChild(li);
+    });
+
+    // Mark the section currently in view.
+    const links = new Map([...tocList.querySelectorAll("a")].map((a) => [a.getAttribute("href").slice(1), a]));
+    if ("IntersectionObserver" in window && heads.length) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            links.forEach((a) => a.classList.remove("active"));
+            const a = links.get(e.target.id);
+            if (a) a.classList.add("active");
+          }
+        });
+      }, { rootMargin: "0px 0px -75% 0px" });
+      heads.forEach((h) => obs.observe(h));
+    }
+
+    if (location.hash) {
+      const target = document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView();
+    }
+  })();
+</script>
+</body>
+</html>

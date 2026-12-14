@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="334" viewBox="0 0 720 334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="720" height="334" fill="white"/>
+<text x="16" y="28" font-size="19" font-weight="600">Llama 3 70B block forward pass, TP4, S=8192</text>
+<text x="16" y="71.0" font-size="17">rank 0</text>
+<rect x="74" y="50" width="616" height="30" fill="#eeeeee"/>
+<rect x="74.00" y="50" width="2.95" height="30" fill="#e8932c"/>
+<rect x="77.26" y="50" width="44.17" height="30" fill="#d64545"/>
+<rect x="120.64" y="50" width="42.38" height="30" fill="#3b6fd4"/>
+<rect x="163.35" y="50" width="3.15" height="30" fill="#e8932c"/>
+<rect x="166.93" y="50" width="31.20" height="30" fill="#8a4fd0"/>
+<rect x="198.05" y="50" width="29.58" height="30" fill="#3b6fd4"/>
+<rect x="228.02" y="50" width="44.35" height="30" fill="#d64545"/>
+<rect x="272.60" y="50" width="2.58" height="30" fill="#e8932c"/>
+<rect x="275.43" y="50" width="2.68" height="30" fill="#e8932c"/>
+<rect x="278.31" y="50" width="42.93" height="30" fill="#d64545"/>
+<rect x="320.35" y="50" width="196.70" height="30" fill="#3b6fd4"/>
+<rect x="517.55" y="50" width="12.06" height="30" fill="#e8932c"/>
+<rect x="529.54" y="50" width="97.86" height="30" fill="#3b6fd4"/>
+<rect x="627.81" y="50" width="59.37" height="30" fill="#d64545"/>
+<rect x="687.42" y="50" width="2.58" height="30" fill="#e8932c"/>
+<text x="16" y="111.0" font-size="17">rank 1</text>
+<rect x="74" y="90" width="616" height="30" fill="#eeeeee"/>
+<rect x="74.00" y="90" width="2.97" height="30" fill="#e8932c"/>
+<rect x="77.26" y="90" width="39.79" height="30" fill="#d64545"/>
+<rect x="116.96" y="90" width="42.55" height="30" fill="#3b6fd4"/>
+<rect x="159.92" y="90" width="3.23" height="30" fill="#e8932c"/>
+<rect x="163.51" y="90" width="31.77" height="30" fill="#8a4fd0"/>
+<rect x="195.21" y="90" width="30.63" height="30" fill="#3b6fd4"/>
+<rect x="226.39" y="90" width="44.77" height="30" fill="#d64545"/>
+<rect x="271.49" y="90" width="2.64" height="30" fill="#e8932c"/>
+<rect x="274.33" y="90" width="2.72" height="30" fill="#e8932c"/>
+<rect x="277.56" y="90" width="39.51" height="30" fill="#d64545"/>
+<rect x="316.92" y="90" width="198.64" height="30" fill="#3b6fd4"/>
+<rect x="516.06" y="90" width="12.21" height="30" fill="#e8932c"/>
+<rect x="528.22" y="90" width="99.98" height="30" fill="#3b6fd4"/>
+<rect x="628.69" y="90" width="57.58" height="30" fill="#d64545"/>
+<rect x="686.63" y="90" width="2.58" height="30" fill="#e8932c"/>
+<text x="16" y="150.9" font-size="17">rank 2</text>
+<rect x="74" y="130" width="616" height="30" fill="#eeeeee"/>
+<rect x="74.00" y="130" width="3.13" height="30" fill="#e8932c"/>
+<rect x="77.62" y="130" width="41.21" height="30" fill="#d64545"/>
+<rect x="118.73" y="130" width="44.02" height="30" fill="#3b6fd4"/>
+<rect x="163.17" y="130" width="3.31" height="30" fill="#e8932c"/>
+<rect x="166.75" y="130" width="32.87" height="30" fill="#8a4fd0"/>
+<rect x="199.53" y="130" width="31.34" height="30" fill="#3b6fd4"/>
+<rect x="231.44" y="130" width="39.88" height="30" fill="#d64545"/>
+<rect x="271.88" y="130" width="2.46" height="30" fill="#e8932c"/>
+<rect x="274.72" y="130" width="2.82" height="30" fill="#e8932c"/>
+<rect x="277.95" y="130" width="41.32" height="30" fill="#d64545"/>
+<rect x="319.09" y="130" width="207.02" height="30" fill="#3b6fd4"/>
+<rect x="526.34" y="130" width="12.62" height="30" fill="#e8932c"/>
+<rect x="538.89" y="130" width="103.40" height="30" fill="#3b6fd4"/>
+<rect x="642.70" y="130" width="42.91" height="30" fill="#d64545"/>
+<rect x="685.98" y="130" width="2.58" height="30" fill="#e8932c"/>
+<text x="16" y="190.9" font-size="17">rank 3</text>
+<rect x="74" y="170" width="616" height="30" fill="#eeeeee"/>
+<rect x="74.00" y="170" width="3.18" height="30" fill="#e8932c"/>
+<rect x="77.62" y="170" width="42.66" height="30" fill="#d64545"/>
+<rect x="119.53" y="170" width="44.46" height="30" fill="#3b6fd4"/>
+<rect x="164.24" y="170" width="3.36" height="30" fill="#e8932c"/>
+<rect x="167.82" y="170" width="33.20" height="30" fill="#8a4fd0"/>
+<rect x="200.94" y="170" width="31.50" height="30" fill="#3b6fd4"/>
+<rect x="232.89" y="170" width="38.39" height="30" fill="#d64545"/>
+<rect x="271.53" y="170" width="2.47" height="30" fill="#e8932c"/>
+<rect x="274.35" y="170" width="2.86" height="30" fill="#e8932c"/>
+<rect x="277.58" y="170" width="42.56" height="30" fill="#d64545"/>
+<rect x="319.38" y="170" width="210.65" height="30" fill="#3b6fd4"/>
+<rect x="530.28" y="170" width="12.70" height="30" fill="#e8932c"/>
+<rect x="542.90" y="170" width="104.59" height="30" fill="#3b6fd4"/>
+<rect x="648.09" y="170" width="37.70" height="30" fill="#d64545"/>
+<rect x="686.33" y="170" width="2.44" height="30" fill="#e8932c"/>
+<line x1="74.0" y1="206" x2="74.0" y2="212" stroke="black"/>
+<text x="74.0" y="230" font-size="16" text-anchor="middle">0 ms</text>
+<line x1="161.6" y1="206" x2="161.6" y2="212" stroke="black"/>
+<text x="161.6" y="230" font-size="16" text-anchor="middle">0.5 ms</text>
+<line x1="249.1" y1="206" x2="249.1" y2="212" stroke="black"/>
+<text x="249.1" y="230" font-size="16" text-anchor="middle">1 ms</text>
+<line x1="336.7" y1="206" x2="336.7" y2="212" stroke="black"/>
+<text x="336.7" y="230" font-size="16" text-anchor="middle">1.5 ms</text>
+<line x1="424.3" y1="206" x2="424.3" y2="212" stroke="black"/>
+<text x="424.3" y="230" font-size="16" text-anchor="middle">2 ms</text>
+<line x1="511.8" y1="206" x2="511.8" y2="212" stroke="black"/>
+<text x="511.8" y="230" font-size="16" text-anchor="middle">2.5 ms</text>
+<line x1="599.4" y1="206" x2="599.4" y2="212" stroke="black"/>
+<text x="599.4" y="230" font-size="16" text-anchor="middle">3 ms</text>
+<line x1="687.0" y1="206" x2="687.0" y2="212" stroke="black"/>
+<text x="687.0" y="230" font-size="16" text-anchor="middle">3.5 ms</text>
+<rect x="16.0" y="251" width="16" height="16" fill="#3b6fd4"/>
+<text x="40.0" y="264" font-size="16">GEMM (cuBLAS)</text>
+<rect x="360.0" y="251" width="16" height="16" fill="#8a4fd0"/>
+<text x="384.0" y="264" font-size="16">attention (FA4)</text>
+<rect x="16.0" y="279" width="16" height="16" fill="#e8932c"/>
+<text x="40.0" y="292" font-size="16">memory-bound (norm, rope, SwiGLU, add)</text>
+<rect x="360.0" y="279" width="16" height="16" fill="#d64545"/>
+<text x="384.0" y="292" font-size="16">NCCL all-gather / reduce-scatter</text>
+</svg>

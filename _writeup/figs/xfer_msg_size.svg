@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="400" viewBox="0 0 1160 400" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222">
+<rect width="1160" height="400" fill="white"/>
+<line x1="90" y1="340.0" x2="550" y2="340.0" stroke="#e3e3e3"/>
+<text x="82" y="344.0" text-anchor="end">0</text>
+<line x1="90" y1="273.3" x2="550" y2="273.3" stroke="#e3e3e3"/>
+<text x="82" y="277.3" text-anchor="end">200</text>
+<line x1="90" y1="206.7" x2="550" y2="206.7" stroke="#e3e3e3"/>
+<text x="82" y="210.7" text-anchor="end">400</text>
+<line x1="90" y1="140.0" x2="550" y2="140.0" stroke="#e3e3e3"/>
+<text x="82" y="144.0" text-anchor="end">600</text>
+<line x1="90" y1="73.3" x2="550" y2="73.3" stroke="#e3e3e3"/>
+<text x="82" y="77.3" text-anchor="end">800</text>
+<line x1="90.0" y1="40" x2="90.0" y2="340" stroke="#e3e3e3"/>
+<text x="90.0" y="358" text-anchor="middle">1 KB</text>
+<line x1="182.0" y1="40" x2="182.0" y2="340" stroke="#e3e3e3"/>
+<text x="182.0" y="358" text-anchor="middle">16 KB</text>
+<line x1="274.0" y1="40" x2="274.0" y2="340" stroke="#e3e3e3"/>
+<text x="274.0" y="358" text-anchor="middle">256 KB</text>
+<line x1="366.0" y1="40" x2="366.0" y2="340" stroke="#e3e3e3"/>
+<text x="366.0" y="358" text-anchor="middle">4 MB</text>
+<line x1="458.0" y1="40" x2="458.0" y2="340" stroke="#e3e3e3"/>
+<text x="458.0" y="358" text-anchor="middle">64 MB</text>
+<line x1="550.0" y1="40" x2="550.0" y2="340" stroke="#e3e3e3"/>
+<text x="550.0" y="358" text-anchor="middle">1 GB</text>
+<rect x="90" y="40" width="460" height="300" fill="none" stroke="#222"/>
+<text x="320.0" y="28" text-anchor="middle" font-size="16" font-weight="bold">pull</text>
+<text x="320.0" y="382" text-anchor="middle">message size</text>
+<text x="42" y="190.0" text-anchor="middle" transform="rotate(-90 42 190.0)">bandwidth (GB/s)</text>
+<polyline points="90.0,339.9 113.0,339.9 136.0,339.7 159.0,339.5 182.0,339.0 205.0,338.0 228.0,336.0 251.0,332.0 274.0,324.3 297.0,311.5 320.0,290.8 343.0,259.2 366.0,220.0 389.0,172.6 412.0,133.0 435.0,104.4 458.0,86.0 481.0,76.2 504.0,70.4 527.0,67.4 550.0,65.7" fill="none" stroke="#1b9e77" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="90.0,106.3 113.0,90.2 136.0,79.2 159.0,78.5 182.0,78.5 205.0,78.7 228.0,79.2 241.5,81.3" fill="none" stroke="#3b6fd4" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="241.5,81.3 550.0,81.3" fill="none" stroke="#3b6fd4" stroke-width="2.2" stroke-dasharray="6,4" stroke-linejoin="round"/>
+<line x1="104" y1="200.0" x2="130" y2="200.0" stroke="#1b9e77" stroke-width="2.5"/>
+<text x="136" y="204.0" font-size="13">copy engine</text>
+<line x1="104" y1="220.0" x2="130" y2="220.0" stroke="#3b6fd4" stroke-width="2.5"/>
+<text x="136" y="224.0" font-size="13">TMA</text>
+<line x1="660" y1="340.0" x2="1120" y2="340.0" stroke="#e3e3e3"/>
+<text x="652" y="344.0" text-anchor="end">0</text>
+<line x1="660" y1="273.3" x2="1120" y2="273.3" stroke="#e3e3e3"/>
+<text x="652" y="277.3" text-anchor="end">200</text>
+<line x1="660" y1="206.7" x2="1120" y2="206.7" stroke="#e3e3e3"/>
+<text x="652" y="210.7" text-anchor="end">400</text>
+<line x1="660" y1="140.0" x2="1120" y2="140.0" stroke="#e3e3e3"/>
+<text x="652" y="144.0" text-anchor="end">600</text>
+<line x1="660" y1="73.3" x2="1120" y2="73.3" stroke="#e3e3e3"/>
+<text x="652" y="77.3" text-anchor="end">800</text>
+<line x1="660.0" y1="40" x2="660.0" y2="340" stroke="#e3e3e3"/>
+<text x="660.0" y="358" text-anchor="middle">1 KB</text>
+<line x1="752.0" y1="40" x2="752.0" y2="340" stroke="#e3e3e3"/>
+<text x="752.0" y="358" text-anchor="middle">16 KB</text>
+<line x1="844.0" y1="40" x2="844.0" y2="340" stroke="#e3e3e3"/>
+<text x="844.0" y="358" text-anchor="middle">256 KB</text>
+<line x1="936.0" y1="40" x2="936.0" y2="340" stroke="#e3e3e3"/>
+<text x="936.0" y="358" text-anchor="middle">4 MB</text>
+<line x1="1028.0" y1="40" x2="1028.0" y2="340" stroke="#e3e3e3"/>
+<text x="1028.0" y="358" text-anchor="middle">64 MB</text>
+<line x1="1120.0" y1="40" x2="1120.0" y2="340" stroke="#e3e3e3"/>
+<text x="1120.0" y="358" text-anchor="middle">1 GB</text>
+<rect x="660" y="40" width="460" height="300" fill="none" stroke="#222"/>
+<text x="890.0" y="28" text-anchor="middle" font-size="16" font-weight="bold">push</text>
+<text x="890.0" y="382" text-anchor="middle">message size</text>
+<text x="612" y="190.0" text-anchor="middle" transform="rotate(-90 612 190.0)">bandwidth (GB/s)</text>
+<polyline points="660.0,339.9 683.0,339.8 706.0,339.6 729.0,339.3 752.0,338.7 775.0,337.4 798.0,334.7 821.0,329.5 844.0,319.4 867.0,302.8 890.0,276.0 913.0,237.4 936.0,194.0 959.0,158.2 982.0,137.5 1005.0,121.3 1028.0,102.0 1051.0,91.3 1074.0,85.5 1097.0,82.3 1120.0,80.8" fill="none" stroke="#1b9e77" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="660.0,130.3 683.0,112.2 706.0,102.5 729.0,102.3 752.0,102.1 775.0,102.2 798.0,102.3 811.5,102.7" fill="none" stroke="#3b6fd4" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="811.5,102.7 1120.0,102.7" fill="none" stroke="#3b6fd4" stroke-width="2.2" stroke-dasharray="6,4" stroke-linejoin="round"/>
+<line x1="674" y1="200.0" x2="700" y2="200.0" stroke="#1b9e77" stroke-width="2.5"/>
+<text x="706" y="204.0" font-size="13">copy engine</text>
+<line x1="674" y1="220.0" x2="700" y2="220.0" stroke="#3b6fd4" stroke-width="2.5"/>
+<text x="706" y="224.0" font-size="13">TMA</text>
+</svg>

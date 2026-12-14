@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="504" font-family="sans-serif" font-size="12">
+<rect width="1100" height="504" fill="white"/>
+<text x="10" y="22" font-size="14">Llama-3-70B block, TP4, T=8192: one forward pass, kernels per rank (sequential 3.52 ms, fused 2.97 ms)</text>
+<text x="10" y="54" font-weight="bold">sequential (cuBLAS + NCCL): 3.52 ms</text>
+<text x="10" y="78.8">rank 0</text>
+<rect x="150" y="62" width="930" height="24" fill="#eeeeee"/>
+<rect x="150.00" y="62" width="4.46" height="24" fill="#e8932c"/>
+<rect x="154.92" y="62" width="66.69" height="24" fill="#d64545"/>
+<rect x="220.41" y="62" width="63.98" height="24" fill="#3b6fd4"/>
+<rect x="284.89" y="62" width="4.76" height="24" fill="#e8932c"/>
+<rect x="290.30" y="62" width="47.10" height="24" fill="#8a4fd0"/>
+<rect x="337.28" y="62" width="44.66" height="24" fill="#3b6fd4"/>
+<rect x="382.53" y="62" width="66.95" height="24" fill="#d64545"/>
+<rect x="449.83" y="62" width="3.89" height="24" fill="#e8932c"/>
+<rect x="454.11" y="62" width="4.04" height="24" fill="#e8932c"/>
+<rect x="458.45" y="62" width="64.81" height="24" fill="#d64545"/>
+<rect x="521.92" y="62" width="296.97" height="24" fill="#3b6fd4"/>
+<rect x="819.65" y="62" width="18.21" height="24" fill="#e8932c"/>
+<rect x="837.74" y="62" width="147.74" height="24" fill="#3b6fd4"/>
+<rect x="986.11" y="62" width="89.63" height="24" fill="#d64545"/>
+<rect x="1076.10" y="62" width="3.90" height="24" fill="#e8932c"/>
+<text x="10" y="110.8">rank 1</text>
+<rect x="150" y="94" width="930" height="24" fill="#eeeeee"/>
+<rect x="150.00" y="94" width="4.48" height="24" fill="#e8932c"/>
+<rect x="154.92" y="94" width="60.07" height="24" fill="#d64545"/>
+<rect x="214.86" y="94" width="64.24" height="24" fill="#3b6fd4"/>
+<rect x="279.72" y="94" width="4.88" height="24" fill="#e8932c"/>
+<rect x="285.13" y="94" width="47.97" height="24" fill="#8a4fd0"/>
+<rect x="332.99" y="94" width="46.24" height="24" fill="#3b6fd4"/>
+<rect x="380.07" y="94" width="67.59" height="24" fill="#d64545"/>
+<rect x="448.16" y="94" width="3.98" height="24" fill="#e8932c"/>
+<rect x="452.45" y="94" width="4.11" height="24" fill="#e8932c"/>
+<rect x="457.33" y="94" width="59.65" height="24" fill="#d64545"/>
+<rect x="516.74" y="94" width="299.89" height="24" fill="#3b6fd4"/>
+<rect x="817.40" y="94" width="18.44" height="24" fill="#e8932c"/>
+<rect x="835.75" y="94" width="150.94" height="24" fill="#3b6fd4"/>
+<rect x="987.44" y="94" width="86.93" height="24" fill="#d64545"/>
+<rect x="1074.91" y="94" width="3.89" height="24" fill="#e8932c"/>
+<text x="10" y="142.8">rank 2</text>
+<rect x="150" y="126" width="930" height="24" fill="#eeeeee"/>
+<rect x="150.00" y="126" width="4.72" height="24" fill="#e8932c"/>
+<rect x="155.47" y="126" width="62.22" height="24" fill="#d64545"/>
+<rect x="217.53" y="126" width="66.46" height="24" fill="#3b6fd4"/>
+<rect x="284.63" y="126" width="4.99" height="24" fill="#e8932c"/>
+<rect x="290.03" y="126" width="49.62" height="24" fill="#8a4fd0"/>
+<rect x="339.52" y="126" width="47.32" height="24" fill="#3b6fd4"/>
+<rect x="387.69" y="126" width="60.21" height="24" fill="#d64545"/>
+<rect x="448.74" y="126" width="3.71" height="24" fill="#e8932c"/>
+<rect x="453.03" y="126" width="4.26" height="24" fill="#e8932c"/>
+<rect x="457.91" y="126" width="62.38" height="24" fill="#d64545"/>
+<rect x="520.02" y="126" width="312.55" height="24" fill="#3b6fd4"/>
+<rect x="832.91" y="126" width="19.06" height="24" fill="#e8932c"/>
+<rect x="851.87" y="126" width="156.10" height="24" fill="#3b6fd4"/>
+<rect x="1008.59" y="126" width="64.78" height="24" fill="#d64545"/>
+<rect x="1073.93" y="126" width="3.89" height="24" fill="#e8932c"/>
+<text x="10" y="174.8">rank 3</text>
+<rect x="150" y="158" width="930" height="24" fill="#eeeeee"/>
+<rect x="150.00" y="158" width="4.80" height="24" fill="#e8932c"/>
+<rect x="155.47" y="158" width="64.40" height="24" fill="#d64545"/>
+<rect x="218.74" y="158" width="67.12" height="24" fill="#3b6fd4"/>
+<rect x="286.24" y="158" width="5.07" height="24" fill="#e8932c"/>
+<rect x="291.65" y="158" width="50.13" height="24" fill="#8a4fd0"/>
+<rect x="341.65" y="158" width="47.55" height="24" fill="#3b6fd4"/>
+<rect x="389.89" y="158" width="57.96" height="24" fill="#d64545"/>
+<rect x="448.22" y="158" width="3.73" height="24" fill="#e8932c"/>
+<rect x="452.48" y="158" width="4.32" height="24" fill="#e8932c"/>
+<rect x="457.36" y="158" width="64.26" height="24" fill="#d64545"/>
+<rect x="520.46" y="158" width="318.02" height="24" fill="#3b6fd4"/>
+<rect x="838.86" y="158" width="19.18" height="24" fill="#e8932c"/>
+<rect x="857.91" y="158" width="157.90" height="24" fill="#3b6fd4"/>
+<rect x="1016.72" y="158" width="56.92" height="24" fill="#d64545"/>
+<rect x="1074.46" y="158" width="3.68" height="24" fill="#e8932c"/>
+<text x="10" y="218" font-weight="bold">fused (our AG-GEMM / GEMM-RS): 2.97 ms</text>
+<text x="10" y="242.8">rank 0</text>
+<rect x="150" y="226" width="930" height="24" fill="#eeeeee"/>
+<rect x="150.00" y="226" width="5.09" height="24" fill="#e8932c"/>
+<rect x="154.97" y="226" width="83.32" height="24" fill="#1b9e77"/>
+<rect x="238.90" y="226" width="5.45" height="24" fill="#e8932c"/>
+<rect x="244.80" y="226" width="52.45" height="24" fill="#8a4fd0"/>
+<rect x="301.52" y="226" width="63.36" height="24" fill="#1b9e77"/>
+<rect x="365.58" y="226" width="4.44" height="24" fill="#e8932c"/>
+<rect x="369.89" y="226" width="338.64" height="24" fill="#1b9e77"/>
+<rect x="708.88" y="226" width="19.97" height="24" fill="#e8932c"/>
+<rect x="732.70" y="226" width="200.51" height="24" fill="#1b9e77"/>
+<text x="24" y="259" font-size="9" fill="#555">copy engine</text>
+<rect x="162.06" y="252" width="8.55" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="173.01" y="252" width="8.44" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="183.89" y="252" width="14.82" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="201.49" y="252" width="11.68" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="215.94" y="252" width="4.99" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="374.63" y="252" width="8.77" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="385.86" y="252" width="8.25" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="396.73" y="252" width="8.02" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="407.05" y="252" width="8.51" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="417.83" y="252" width="8.10" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="428.12" y="252" width="7.98" height="7" fill="#d64545" fill-opacity="0.75"/>
+<text x="10" y="283.8">rank 1</text>
+<rect x="150" y="267" width="930" height="24" fill="#eeeeee"/>
+<rect x="150.00" y="267" width="5.08" height="24" fill="#e8932c"/>
+<rect x="154.96" y="267" width="79.17" height="24" fill="#1b9e77"/>
+<rect x="234.72" y="267" width="5.27" height="24" fill="#e8932c"/>
+<rect x="240.48" y="267" width="53.77" height="24" fill="#8a4fd0"/>
+<rect x="298.35" y="267" width="64.11" height="24" fill="#1b9e77"/>
+<rect x="362.87" y="267" width="4.48" height="24" fill="#e8932c"/>
+<rect x="367.24" y="267" width="346.96" height="24" fill="#1b9e77"/>
+<rect x="714.86" y="267" width="20.63" height="24" fill="#e8932c"/>
+<rect x="739.25" y="267" width="191.51" height="24" fill="#1b9e77"/>
+<text x="24" y="300" font-size="9" fill="#555">copy engine</text>
+<rect x="159.70" y="293" width="8.69" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="169.94" y="293" width="8.45" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="180.22" y="293" width="14.64" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="196.57" y="293" width="11.96" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="210.12" y="293" width="4.64" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="371.54" y="293" width="8.59" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="381.71" y="293" width="7.96" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="391.46" y="293" width="7.57" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="400.75" y="293" width="7.56" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="409.91" y="293" width="8.37" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="420.15" y="293" width="8.31" height="7" fill="#d64545" fill-opacity="0.75"/>
+<text x="10" y="324.8">rank 2</text>
+<rect x="150" y="308" width="930" height="24" fill="#eeeeee"/>
+<rect x="150.00" y="308" width="4.74" height="24" fill="#e8932c"/>
+<rect x="154.62" y="308" width="81.95" height="24" fill="#1b9e77"/>
+<rect x="237.41" y="308" width="5.09" height="24" fill="#e8932c"/>
+<rect x="243.18" y="308" width="51.28" height="24" fill="#8a4fd0"/>
+<rect x="298.83" y="308" width="67.88" height="24" fill="#1b9e77"/>
+<rect x="367.28" y="308" width="4.21" height="24" fill="#e8932c"/>
+<rect x="371.37" y="308" width="327.87" height="24" fill="#1b9e77"/>
+<rect x="699.77" y="308" width="19.66" height="24" fill="#e8932c"/>
+<rect x="722.99" y="308" width="212.17" height="24" fill="#1b9e77"/>
+<text x="24" y="341" font-size="9" fill="#555">copy engine</text>
+<rect x="165.02" y="334" width="7.86" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="174.64" y="334" width="7.83" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="184.37" y="334" width="14.54" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="200.68" y="334" width="11.31" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="213.64" y="334" width="4.42" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="377.37" y="334" width="8.18" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="387.58" y="334" width="7.64" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="397.21" y="334" width="8.07" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="406.97" y="334" width="7.69" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="416.13" y="334" width="7.87" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="425.94" y="334" width="7.54" height="7" fill="#d64545" fill-opacity="0.75"/>
+<text x="10" y="365.8">rank 3</text>
+<rect x="150" y="349" width="930" height="24" fill="#eeeeee"/>
+<rect x="150.00" y="349" width="4.92" height="24" fill="#e8932c"/>
+<rect x="154.81" y="349" width="83.87" height="24" fill="#1b9e77"/>
+<rect x="239.56" y="349" width="5.58" height="24" fill="#e8932c"/>
+<rect x="245.87" y="349" width="52.87" height="24" fill="#8a4fd0"/>
+<rect x="303.20" y="349" width="60.39" height="24" fill="#1b9e77"/>
+<rect x="363.94" y="349" width="4.30" height="24" fill="#e8932c"/>
+<rect x="368.11" y="349" width="347.13" height="24" fill="#1b9e77"/>
+<rect x="715.85" y="349" width="20.30" height="24" fill="#e8932c"/>
+<rect x="740.29" y="349" width="191.91" height="24" fill="#1b9e77"/>
+<text x="24" y="382" font-size="9" fill="#555">copy engine</text>
+<rect x="162.75" y="375" width="8.74" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="173.79" y="375" width="8.42" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="184.59" y="375" width="14.80" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="201.35" y="375" width="12.81" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="216.54" y="375" width="5.05" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="374.50" y="375" width="8.81" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="385.44" y="375" width="8.74" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="396.32" y="375" width="8.16" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="406.58" y="375" width="7.92" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="416.86" y="375" width="8.60" height="7" fill="#d64545" fill-opacity="0.75"/>
+<rect x="427.71" y="375" width="8.56" height="7" fill="#d64545" fill-opacity="0.75"/>
+<line x1="150.0" y1="404" x2="150.0" y2="409" stroke="black"/>
+<text x="150.0" y="422" text-anchor="middle">0 ms</text>
+<line x1="216.1" y1="404" x2="216.1" y2="409" stroke="black"/>
+<text x="216.1" y="422" text-anchor="middle">0.25 ms</text>
+<line x1="282.2" y1="404" x2="282.2" y2="409" stroke="black"/>
+<text x="282.2" y="422" text-anchor="middle">0.5 ms</text>
+<line x1="348.3" y1="404" x2="348.3" y2="409" stroke="black"/>
+<text x="348.3" y="422" text-anchor="middle">0.75 ms</text>
+<line x1="414.4" y1="404" x2="414.4" y2="409" stroke="black"/>
+<text x="414.4" y="422" text-anchor="middle">1 ms</text>
+<line x1="480.5" y1="404" x2="480.5" y2="409" stroke="black"/>
+<text x="480.5" y="422" text-anchor="middle">1.25 ms</text>
+<line x1="546.6" y1="404" x2="546.6" y2="409" stroke="black"/>
+<text x="546.6" y="422" text-anchor="middle">1.5 ms</text>
+<line x1="612.7" y1="404" x2="612.7" y2="409" stroke="black"/>
+<text x="612.7" y="422" text-anchor="middle">1.75 ms</text>
+<line x1="678.8" y1="404" x2="678.8" y2="409" stroke="black"/>
+<text x="678.8" y="422" text-anchor="middle">2 ms</text>
+<line x1="744.9" y1="404" x2="744.9" y2="409" stroke="black"/>
+<text x="744.9" y="422" text-anchor="middle">2.25 ms</text>
+<line x1="811.0" y1="404" x2="811.0" y2="409" stroke="black"/>
+<text x="811.0" y="422" text-anchor="middle">2.5 ms</text>
+<line x1="877.1" y1="404" x2="877.1" y2="409" stroke="black"/>
+<text x="877.1" y="422" text-anchor="middle">2.75 ms</text>
+<line x1="943.2" y1="404" x2="943.2" y2="409" stroke="black"/>
+<text x="943.2" y="422" text-anchor="middle">3 ms</text>
+<line x1="1009.3" y1="404" x2="1009.3" y2="409" stroke="black"/>
+<text x="1009.3" y="422" text-anchor="middle">3.25 ms</text>
+<line x1="1075.4" y1="404" x2="1075.4" y2="409" stroke="black"/>
+<text x="1075.4" y="422" text-anchor="middle">3.5 ms</text>
+<rect x="10" y="433" width="14" height="14" fill="#3b6fd4"/>
+<text x="30" y="444">GEMM (cuBLAS)</text>
+<rect x="142.39999999999998" y="433" width="14" height="14" fill="#1b9e77"/>
+<text x="162.39999999999998" y="444">fused GEMM + all-gather / reduce-scatter (ours)</text>
+<rect x="505.99999999999994" y="433" width="14" height="14" fill="#8a4fd0"/>
+<text x="526.0" y="444">attention (FA4)</text>
+<rect x="652.0" y="433" width="14" height="14" fill="#e8932c"/>
+<text x="672.0" y="444">memory-bound (norm, rope, SwiGLU, add)</text>
+<rect x="10" y="455" width="14" height="14" fill="#d64545"/>
+<text x="30" y="466">NCCL collective / copy-engine copy</text>
+<text x="10" y="490" fill="#555">grey = no kernel running</text>
+</svg>

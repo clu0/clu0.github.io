@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 1030" width="520" height="1030">
+<rect width="520" height="1030" fill="#ffffff"/>
+<text x="24.0" y="36.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="21" fill="#1e1e1e" text-anchor="start"><tspan x="24.0" dy="0.0">Transformer block, SP-TP forward (per rank)</tspan></text>
+<path d="M7.9 62.3 L72.3 61.3 L71.0 75.7 L7.5 76.6 Z" fill="#e9ecef" stroke="none"/>
+<path d="M5.6 62.6 C27.4 61.8 52.9 61.2 72.5 62.4 M5.6 62.8 C31.8 62.7 48.0 61.9 73.3 61.2" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M71.7 60.6 C72.2 66.6 71.9 71.2 72.1 77.1 M71.9 60.7 C72.2 66.1 71.8 72.2 72.1 77.4" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M73.2 76.3 C49.5 75.7 31.8 76.4 6.8 75.7 M72.1 76.0 C53.9 75.5 29.7 76.0 7.6 76.0" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.7 76.3 C8.0 71.6 8.1 66.1 7.9 60.3 M7.6 76.1 C8.0 71.7 7.9 66.0 7.9 60.1" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84.0" y="74.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="84.0" dy="0.0">residual  (S/P, D)</tspan></text>
+<path d="M168.0 140.9 L232.0 140.9 L231.3 154.8 L167.7 153.4 Z" fill="#b2f2bb" stroke="none"/>
+<path d="M165.5 140.2 C188.7 139.2 209.8 140.5 235.0 141.0 M167.0 140.3 C188.5 140.2 209.4 140.7 233.5 140.1" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232.4 139.7 C231.8 144.5 231.9 149.6 231.8 154.9 M232.2 139.7 C231.9 145.1 231.9 149.1 231.8 154.4" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M233.5 153.5 C211.4 153.8 187.0 153.3 167.1 154.9 M234.2 153.8 C209.8 153.9 190.9 154.2 167.4 154.8" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168.2 154.6 C168.1 149.1 168.1 144.3 167.6 140.2 M168.0 154.8 C167.9 149.9 168.1 144.3 167.9 139.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="143.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">RMSNorm</tspan></text>
+<text x="330.0" y="160.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S/P, D)</tspan></text>
+<path d="M168.1 184.2 L231.2 184.1 L232.4 211.8 L167.5 211.8 Z" fill="#d0bfff" stroke="none"/>
+<path d="M168.1 183.7 C188.8 183.5 212.1 183.7 232.6 184.0 M166.8 183.7 C188.2 183.6 209.0 183.9 234.4 183.1" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M231.7 184.2 C232.0 192.1 231.8 202.8 232.0 212.4 M231.7 183.6 C232.0 192.3 232.1 203.3 232.4 212.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M233.0 212.3 C209.6 212.2 187.4 212.3 167.4 212.1 M232.7 211.7 C212.7 211.9 190.6 212.7 166.1 211.3" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168.4 213.4 C168.3 203.7 167.9 191.9 168.5 182.7 M167.5 213.8 C167.9 202.5 167.8 192.8 168.4 182.7" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="194.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">all-gather</tspan></text>
+<text x="330.0" y="211.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S, D)</tspan></text>
+<path d="M199.9 156.9 C200.2 165.7 200.1 172.1 199.9 180.9 M200.5 157.0 C199.8 165.8 199.9 172.5 199.5 181.4" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.9 180.7 C198.9 178.8 197.8 176.6 196.6 174.1 M199.6 180.7 C198.9 178.8 197.7 176.5 196.1 174.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.3 181.1 C201.2 178.6 202.4 176.3 203.3 174.0 M200.2 181.0 C201.2 178.5 202.4 176.4 203.7 173.8" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180.4 241.6 L220.8 242.0 L220.7 270.4 L180.9 270.4 Z" fill="#ffd8a8" stroke="none"/>
+<path d="M178.5 241.4 C191.2 242.2 207.2 242.5 220.2 241.6 M179.7 242.4 C191.7 242.4 206.6 241.7 221.5 241.3" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M220.3 240.6 C220.3 250.1 219.7 261.5 220.1 271.4 M220.6 241.0 C219.7 250.3 219.9 261.4 220.5 271.5" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M221.1 269.6 C206.6 269.7 194.7 270.1 179.7 270.3 M222.4 270.7 C207.4 270.0 194.6 270.3 179.7 269.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M179.9 270.3 C180.2 259.5 179.9 252.1 179.6 241.8 M179.5 270.4 C180.1 260.6 179.9 251.2 180.2 241.4" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="252.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">QKV proj + RoPE</tspan></text>
+<text x="330.0" y="269.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S, H(Q+2K)/P)</tspan></text>
+<path d="M199.8 214.8 C200.0 222.9 200.1 230.1 200.5 238.8 M199.7 214.8 C200.1 224.0 199.9 230.4 199.9 238.8" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.9 239.0 C198.7 236.5 197.7 234.5 196.5 231.5 M200.4 239.1 C198.9 236.8 197.7 234.5 196.1 231.8" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.1 239.1 C201.4 236.3 202.5 234.0 203.7 231.9 M200.0 238.9 C201.1 236.8 202.5 234.1 203.8 232.1" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184.3 300.2 L216.4 299.7 L215.6 327.0 L184.8 328.6 Z" fill="#ffd8a8" stroke="none"/>
+<path d="M183.0 299.4 C194.0 299.7 204.9 300.3 217.5 299.5 M183.0 300.0 C193.4 299.8 207.5 300.3 218.3 300.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M216.5 298.0 C215.8 309.3 215.8 318.2 215.8 328.0 M215.7 298.1 C216.2 308.4 215.8 319.0 216.5 327.9" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M218.0 327.9 C206.9 328.1 196.4 327.6 182.5 328.0 M217.9 328.1 C206.2 328.0 193.7 328.1 183.5 328.5" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184.5 328.1 C184.3 318.7 183.9 310.2 184.4 299.5 M184.4 329.0 C184.3 318.5 183.9 308.9 184.0 299.8" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="310.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">flash attention</tspan></text>
+<text x="330.0" y="327.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S, HQ/P)</tspan></text>
+<path d="M199.8 272.5 C200.2 282.1 200.2 289.1 199.6 296.5 M200.5 273.0 C199.7 281.8 200.1 288.2 199.7 297.4" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.1 296.8 C198.7 294.5 197.5 292.1 196.4 290.0 M200.2 296.9 C198.7 294.6 197.7 292.6 196.1 289.5" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.9 296.9 C201.2 294.6 202.5 292.0 203.7 289.9 M200.3 296.9 C201.2 294.8 202.5 292.2 204.0 289.5" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.4 357.2 L232.9 357.1 L231.4 385.9 L168.6 386.4 Z" fill="#ffd8a8" stroke="none"/>
+<path d="M166.1 358.0 C185.3 357.3 210.5 358.6 233.1 357.5 M166.6 358.0 C190.1 358.3 213.9 358.6 234.1 357.9" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232.2 357.1 C232.3 367.1 232.1 376.6 231.6 388.0 M231.6 357.2 C232.0 367.8 232.1 377.3 231.8 388.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232.1 386.9 C210.3 386.6 189.7 386.5 168.7 386.3 M232.4 386.2 C209.8 386.0 187.4 386.5 167.3 385.5" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.5 388.7 C167.7 377.4 168.0 365.4 168.1 356.3 M168.5 387.7 C168.3 378.3 167.7 367.7 167.7 356.1" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="368.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">O proj</tspan></text>
+<text x="330.0" y="385.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S, D)</tspan></text>
+<path d="M199.6 330.8 C200.0 339.3 199.8 345.7 200.5 355.4 M199.6 330.7 C200.3 338.2 200.3 347.8 199.9 355.4" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.2 354.7 C198.9 352.7 197.5 350.1 196.2 347.6 M199.7 354.8 C198.6 352.4 197.7 350.4 196.2 348.1" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.7 354.7 C201.1 352.8 202.3 350.6 203.5 348.2 M199.7 355.1 C201.2 352.7 202.4 350.4 203.8 348.2" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168.8 417.0 L231.2 415.5 L232.4 430.8 L167.5 430.5 Z" fill="#d0bfff" stroke="none"/>
+<path d="M167.7 415.8 C189.7 415.4 212.4 415.5 232.4 416.3 M166.8 416.4 C187.2 415.7 211.4 415.3 232.5 416.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232.3 415.6 C232.1 420.8 232.1 424.7 231.9 429.9 M231.7 415.9 C232.0 420.4 232.1 424.9 232.4 429.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M231.7 429.9 C213.0 429.3 187.1 429.2 165.5 429.1 M233.1 430.5 C207.3 429.7 187.1 430.6 165.4 429.2" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168.3 431.5 C168.1 424.9 167.8 420.7 167.6 413.8 M168.2 431.4 C168.0 426.3 167.9 420.1 168.0 413.8" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="419.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">reduce-scatter</tspan></text>
+<text x="330.0" y="436.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S/P, D)</tspan></text>
+<path d="M199.6 388.9 C200.3 396.9 199.8 405.4 199.6 412.5 M200.2 389.5 C200.2 396.7 200.3 405.7 199.6 412.9" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.4 413.1 C198.7 410.4 197.5 408.1 196.7 405.5 M200.1 413.0 C198.8 410.6 197.6 408.2 196.6 405.9" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.3 413.2 C201.1 410.8 202.4 408.3 203.5 406.0 M199.7 412.7 C201.1 410.9 202.5 408.0 203.4 406.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M91.2 118.3 L465.8 117.8 Q483.1 118.5 483.6 137.4 L484.0 428.5 Q485.2 447.4 464.7 447.2 L90.9 447.3 Q74.8 445.3 74.6 428.2 L73.9 136.4 Q73.9 118.4 92.5 116.6" fill="none" stroke="#868e96" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92.4 118.6 L467.0 118.1 Q484.1 117.0 483.1 137.1 L482.8 429.1 Q482.9 445.7 466.3 444.7 L91.9 446.8 Q73.7 445.1 72.8 429.3 L72.9 136.5 Q74.4 117.4 92.2 118.5" fill="none" stroke="#868e96" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88.0" y="142.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="15" fill="#868e96" text-anchor="start"><tspan x="88.0" dy="0.0">attention</tspan></text>
+<path d="M40.0 102.0 L189.5 101.6 Q199.5 101.6 199.7 111.6 L200.0 137.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.0 102.0 L190.7 101.6 Q200.7 101.5 200.5 111.5 L200.0 137.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.0 137.0 C198.6 134.1 197.3 131.7 196.1 129.3 M200.1 136.9 C198.8 134.7 197.2 131.4 196.1 128.9" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.1 136.7 C201.3 134.4 202.9 131.3 203.9 128.8 M199.6 136.8 C201.4 134.1 202.9 131.3 204.1 129.1" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="40.0" cy="102.0" r="3.6" fill="#1e1e1e"/>
+<path d="M200.0 433.0 L200.0 462.2 Q200.0 472.2 190.0 472.2 L56.0 472.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.0 433.0 L199.8 461.4 Q199.7 471.4 189.7 471.5 L56.0 472.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55.6 472.4 C58.7 470.6 61.4 469.2 64.3 467.9 M56.2 471.7 C58.9 470.5 61.0 469.5 64.1 468.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55.9 472.0 C58.3 473.2 61.1 474.6 64.3 476.5 M55.9 472.3 C58.9 473.5 61.0 474.5 64.2 476.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25.4 472.5 a14 14 0 1 0 28.0 0 a14 14 0 1 0 -28.0 0" fill="#ffffff" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25.8 471.7 a14 14 0 1 0 28.0 0 a14 14 0 1 0 -28.0 0" fill="#ffffff" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33.2 472.4 C37.2 472.0 42.6 472.0 46.7 472.2 M33.1 471.7 C37.7 472.1 41.9 472.0 47.3 471.7" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.1 465.1 C40.0 470.2 40.0 473.8 39.9 478.9 M40.3 465.1 C40.0 469.3 40.1 473.9 40.3 478.8" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.3 550.8 L232.6 549.4 L232.5 563.4 L168.2 563.0 Z" fill="#b2f2bb" stroke="none"/>
+<path d="M167.2 550.2 C187.5 550.5 213.0 549.9 234.2 550.5 M167.2 549.8 C188.6 549.7 213.5 550.2 233.8 549.7" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232.1 548.9 C232.0 554.6 232.0 559.5 232.0 565.1 M231.7 549.0 C231.8 553.8 232.1 560.0 232.3 565.3" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M231.5 564.1 C209.3 564.3 189.8 564.6 166.5 564.8 M231.7 564.1 C207.7 564.4 191.8 563.5 167.7 563.9" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.9 565.5 C167.8 560.7 168.1 554.6 167.9 549.3 M168.1 565.4 C168.2 560.2 168.0 555.4 168.3 549.1" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="553.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">RMSNorm</tspan></text>
+<text x="330.0" y="570.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S/P, D)</tspan></text>
+<path d="M167.8 594.3 L231.5 593.5 L231.5 622.1 L167.6 622.9 Z" fill="#d0bfff" stroke="none"/>
+<path d="M166.6 594.8 C185.2 594.6 208.7 593.2 233.4 593.7 M165.3 594.0 C189.5 593.4 213.5 594.6 234.0 594.8" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232.4 593.6 C232.4 604.1 232.4 614.9 232.4 624.0 M231.9 593.2 C232.1 603.3 232.3 613.9 232.0 623.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M233.0 622.3 C211.4 621.3 188.9 621.6 166.2 621.1 M233.0 622.9 C210.3 621.5 189.8 621.3 166.3 622.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168.6 624.6 C168.3 614.6 168.1 603.1 168.5 593.6 M168.1 623.5 C167.8 614.0 167.8 603.7 168.1 593.2" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="604.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">all-gather</tspan></text>
+<text x="330.0" y="621.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S, D)</tspan></text>
+<path d="M199.8 567.3 C200.3 576.1 199.9 582.6 200.1 590.6 M200.1 567.2 C200.1 574.9 200.0 583.1 200.4 590.6" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.1 591.2 C198.8 588.6 197.4 586.0 196.4 583.8 M200.0 591.3 C198.7 588.5 197.6 586.3 196.6 584.2" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.1 590.6 C201.2 588.8 202.5 586.1 203.7 584.0 M199.8 591.1 C201.1 588.8 202.5 586.0 203.7 583.8" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87.7 651.5 L312.1 652.0 L312.7 679.2 L87.7 680.7 Z" fill="#ffd8a8" stroke="none"/>
+<path d="M85.4 652.8 C159.7 653.1 234.8 653.3 311.4 653.0 M86.7 651.3 C163.2 650.8 225.7 651.6 311.2 651.3" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M311.5 650.8 C312.2 662.2 312.1 671.2 312.2 681.9 M312.4 650.5 C312.0 662.8 312.0 672.4 312.4 681.7" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M314.5 680.4 C230.0 680.9 170.3 681.4 86.6 679.4 M314.6 680.6 C248.0 680.0 164.1 680.8 86.4 680.7" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M87.8 681.6 C88.3 672.4 87.7 662.3 88.3 651.0 M88.5 682.2 C87.9 670.5 87.6 662.1 87.7 651.3" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="144.0" y="671.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="13" fill="#868e96" text-anchor="middle"><tspan x="144.0" dy="0.0">up</tspan></text>
+<path d="M199.6 652.1 C200.1 661.1 200.1 670.2 200.0 680.4 M200.0 652.2 C199.9 662.6 200.0 670.0 199.7 680.1" fill="none" stroke="#1e1e1e" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256.0" y="671.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="13" fill="#868e96" text-anchor="middle"><tspan x="256.0" dy="0.0">gate</tspan></text>
+<text x="330.0" y="662.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">up &amp; gate proj</tspan></text>
+<text x="330.0" y="679.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S, 2F/P)</tspan></text>
+<path d="M199.6 624.6 C200.0 633.2 199.8 640.5 200.3 649.2 M200.0 625.4 C200.1 633.7 199.8 641.1 200.3 648.8" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.3 649.1 C198.7 646.4 197.7 644.5 196.1 641.6 M199.9 649.2 C198.6 646.3 197.6 644.4 196.1 641.9" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.7 648.7 C201.1 646.9 202.3 644.4 203.5 641.9 M200.3 649.2 C201.2 646.6 202.5 644.1 203.6 641.7" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M143.0 709.3 L257.0 710.1 L256.0 737.2 L144.6 738.7 Z" fill="#b2f2bb" stroke="none"/>
+<path d="M142.8 710.7 C180.6 709.6 222.6 710.7 257.5 710.7 M143.6 710.4 C177.9 710.6 223.0 709.3 257.5 710.1" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255.9 710.1 C256.2 720.2 256.3 727.8 256.4 738.1 M256.0 709.8 C255.7 718.4 256.1 730.3 255.6 738.9" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256.2 737.1 C216.3 738.2 184.6 738.9 143.1 737.7 M258.1 738.5 C220.1 737.3 180.1 738.6 143.4 737.4" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M143.8 738.4 C144.0 728.1 144.3 719.2 143.5 710.0 M143.8 738.3 C144.1 729.9 143.7 719.7 144.3 710.1" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="720.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">SwiGLU</tspan></text>
+<text x="330.0" y="737.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S, F/P)</tspan></text>
+<path d="M200.4 682.7 C200.1 690.0 199.9 699.1 200.0 706.8 M200.3 682.6 C199.9 691.0 200.0 698.7 199.8 707.4" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.6 707.3 C198.9 704.8 197.5 702.2 196.7 700.0 M199.9 707.3 C198.9 705.0 197.8 702.6 196.2 700.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.3 707.1 C201.2 704.6 202.2 702.6 203.6 699.6 M199.8 707.2 C201.1 704.8 202.2 702.6 203.7 700.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M169.0 768.3 L231.7 768.3 L232.8 796.6 L168.1 795.3 Z" fill="#ffd8a8" stroke="none"/>
+<path d="M167.0 767.1 C188.5 767.8 212.7 767.8 232.4 767.1 M167.3 768.3 C191.8 768.8 211.1 767.5 231.5 768.9" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M231.6 766.5 C231.9 775.7 232.2 788.1 231.9 798.0 M232.4 765.8 C232.3 775.8 232.0 786.0 232.2 797.2" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M234.1 796.6 C208.5 796.1 188.1 795.6 167.2 795.5 M233.1 795.6 C209.9 795.4 188.2 796.7 166.3 795.7" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168.4 796.6 C167.9 785.3 167.8 776.6 168.6 766.4 M167.7 796.2 C167.9 786.4 168.1 777.6 168.1 766.4" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="778.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">down proj</tspan></text>
+<text x="330.0" y="795.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S, D)</tspan></text>
+<path d="M199.8 740.5 C200.2 749.2 200.2 757.8 199.7 764.9 M200.5 740.5 C200.2 749.3 199.8 756.1 199.8 764.8" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.3 764.7 C198.9 762.7 197.5 760.0 196.1 757.8 M199.9 764.8 C198.7 762.4 197.6 760.4 196.0 757.5" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.3 764.8 C201.0 763.0 202.3 760.5 203.6 758.2 M200.3 765.3 C201.2 762.7 202.5 760.1 203.8 758.1" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.7 826.7 L231.4 826.2 L232.9 840.5 L168.5 839.4 Z" fill="#d0bfff" stroke="none"/>
+<path d="M166.4 825.7 C189.2 825.3 213.7 826.7 232.6 826.1 M166.6 825.6 C186.7 825.8 213.0 825.3 234.1 825.1" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232.0 824.5 C231.9 829.9 232.1 835.0 232.1 840.5 M232.1 824.5 C232.1 829.5 232.2 834.7 231.6 840.7" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M233.8 840.1 C208.9 840.2 192.2 839.9 166.2 840.7 M232.7 840.2 C208.8 840.5 187.0 840.7 165.6 840.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.7 841.6 C168.1 836.4 168.1 830.5 167.8 825.3 M167.8 841.3 C168.0 836.8 168.1 831.3 168.3 825.3" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="829.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" dy="0.0">reduce-scatter</tspan></text>
+<text x="330.0" y="846.5" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="14" fill="#868e96" text-anchor="start"><tspan x="330.0" dy="0.0">(S/P, D)</tspan></text>
+<path d="M199.9 798.6 C200.2 806.1 200.2 814.8 200.3 823.4 M200.5 798.9 C200.1 806.2 199.8 815.1 199.5 822.7" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.9 823.0 C198.9 820.7 197.5 818.2 196.7 815.9 M200.2 822.8 C198.9 820.8 197.7 818.5 196.1 815.7" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.7 823.2 C201.1 820.8 202.3 818.5 203.6 816.2 M200.0 823.3 C201.1 821.0 202.5 818.0 204.0 815.9" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92.1 528.8 L465.6 526.7 Q485.3 527.9 483.5 547.1 L485.1 837.8 Q484.7 857.4 466.0 856.0 L93.2 855.0 Q74.6 855.2 73.5 838.8 L72.8 547.2 Q74.6 529.2 93.0 528.3" fill="none" stroke="#868e96" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M91.7 526.9 L467.2 528.8 Q483.5 527.4 485.3 545.5 L483.1 837.2 Q484.6 856.9 465.3 856.5 L92.3 856.5 Q73.1 856.8 72.9 836.9 L74.3 547.1 Q74.5 529.0 93.0 528.5" fill="none" stroke="#868e96" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88.0" y="552.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="15" fill="#868e96" text-anchor="start"><tspan x="88.0" dy="0.0">MLP</tspan></text>
+<path d="M40.0 512.0 L190.7 512.7 Q200.7 512.8 200.5 522.8 L200.0 547.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.0 512.0 L190.5 511.5 Q200.5 511.4 200.4 521.4 L200.0 547.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.8 547.0 C198.5 544.0 197.2 541.3 196.0 539.0 M199.6 546.8 C198.7 544.5 197.2 541.6 196.3 538.7" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.3 547.4 C201.4 544.3 202.7 541.8 204.4 538.8 M200.4 547.1 C201.2 544.6 202.9 541.4 203.7 539.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="40.0" cy="512.0" r="3.6" fill="#1e1e1e"/>
+<path d="M200.0 843.0 L199.9 872.7 Q199.8 882.7 189.8 882.6 L56.0 882.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200.0 843.0 L199.7 871.3 Q199.6 881.3 189.6 881.3 L56.0 882.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55.7 882.0 C59.0 880.5 61.5 879.1 63.8 878.0 M56.2 881.8 C58.5 880.7 61.1 879.4 64.3 877.9" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.0 881.7 C58.5 883.2 61.3 884.7 63.8 886.0 M55.6 882.1 C58.9 883.5 61.6 884.8 63.8 886.1" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25.7 881.2 a14 14 0 1 0 28.0 0 a14 14 0 1 0 -28.0 0" fill="#ffffff" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25.4 882.3 a14 14 0 1 0 28.0 0 a14 14 0 1 0 -28.0 0" fill="#ffffff" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33.3 882.2 C37.8 882.0 41.6 882.0 46.8 882.1 M33.3 881.9 C37.2 881.9 42.9 882.0 46.7 882.2" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.8 875.1 C39.9 879.2 40.0 884.1 40.2 889.1 M40.2 874.8 C40.0 879.6 39.9 883.7 39.9 888.8" fill="none" stroke="#1e1e1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.0 78.4 C40.2 86.1 40.2 93.1 39.9 101.9 M39.7 77.7 C40.1 84.8 39.9 92.8 39.6 102.5" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.8 102.1 C39.3 222.6 40.8 344.3 39.8 457.6 M39.1 101.6 C41.4 231.4 39.9 339.1 39.4 457.5" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.0 456.8 C38.6 454.1 37.2 451.4 36.3 449.2 M40.2 457.1 C38.7 454.5 37.5 452.1 35.5 448.8" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.9 456.7 C41.4 454.2 42.6 451.9 44.0 448.8 M39.9 457.2 C41.2 454.6 42.7 451.7 43.8 448.9" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.0 487.4 C40.1 496.1 39.9 503.0 39.8 511.5 M40.5 487.0 C40.1 494.2 40.0 502.8 40.0 511.7" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.3 511.5 C40.5 639.7 39.3 753.7 39.5 866.1 M40.4 512.0 C40.7 623.4 38.8 758.1 39.4 867.2" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.3 867.3 C38.6 864.2 37.4 862.0 36.0 859.2 M39.7 866.9 C38.8 864.5 37.4 861.8 36.3 859.0" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.2 867.2 C41.2 864.6 42.5 862.0 44.2 858.9 M40.3 867.3 C41.3 864.5 42.9 861.4 43.8 859.2" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.1 897.5 C40.1 905.2 40.3 916.1 39.8 924.8 M40.0 896.6 C40.0 906.7 40.2 916.5 40.0 924.5" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.7 925.1 C38.6 922.2 37.3 919.6 35.8 917.3 M39.8 925.0 C38.7 922.4 37.3 919.6 35.7 917.1" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.7 925.4 C41.4 922.2 42.6 919.8 44.3 916.8 M39.7 924.7 C41.3 922.6 42.6 919.9 44.0 916.8" fill="none" stroke="#1e1e1e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.2 927.8 L71.1 927.4 L72.7 942.2 L8.3 942.1 Z" fill="#e9ecef" stroke="none"/>
+<path d="M7.2 927.6 C26.3 927.7 53.0 928.3 71.8 928.5 M7.2 928.6 C26.7 928.6 52.6 927.4 71.6 927.3" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72.0 927.5 C72.1 932.9 71.9 937.5 72.0 943.5 M72.0 927.5 C72.1 932.9 72.1 937.9 71.7 942.9" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M73.4 942.5 C53.7 941.6 29.5 941.6 7.1 942.4 M72.4 942.4 C52.7 942.6 28.7 941.3 7.7 942.3" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.1 943.6 C8.0 938.3 8.0 932.8 7.7 926.4 M7.9 943.6 C8.1 938.8 8.0 933.2 7.6 926.8" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84.0" y="940.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="84.0" dy="0.0">output  (S/P, D)</tspan></text>
+<path d="M23.6 985.7 L53.3 985.8 L53.6 1004.4 L24.0 1005.8 Z" fill="#ffd8a8" stroke="none"/>
+<path d="M22.9 985.2 C32.6 985.2 43.9 985.1 54.8 985.5 M22.6 985.1 C33.5 984.8 43.5 985.3 54.3 984.7" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54.2 982.5 C54.3 989.7 54.1 998.6 54.5 1005.0 M53.6 982.8 C54.1 989.3 53.9 998.1 54.1 1005.2" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56.3 1005.6 C45.3 1004.7 33.3 1004.9 22.4 1004.7 M56.1 1004.9 C45.9 1004.8 32.8 1005.2 22.2 1005.1" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.2 1006.9 C23.9 999.5 24.0 990.3 23.6 982.4 M24.5 1007.3 C23.8 998.2 23.8 991.9 23.8 982.8" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.0" y="1001.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="64.0" dy="0.0">compute bound</tspan></text>
+<path d="M184.4 985.9 L214.8 985.7 L213.5 1005.9 L183.7 1004.7 Z" fill="#d0bfff" stroke="none"/>
+<path d="M183.5 985.4 C193.4 984.7 203.5 985.0 215.7 985.2 M182.8 984.9 C194.9 984.8 205.8 985.2 216.2 984.8" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213.7 984.2 C213.8 991.0 213.9 998.1 213.5 1006.9 M213.9 984.2 C213.8 992.1 213.9 999.9 214.3 1006.7" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215.1 1005.5 C205.1 1005.3 192.8 1005.0 182.3 1004.5 M214.5 1004.6 C205.3 1005.0 194.3 1005.1 182.2 1004.7" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M183.9 1006.9 C184.1 998.4 184.2 990.8 183.7 984.2 M183.5 1007.3 C184.0 998.9 184.0 990.7 184.5 983.7" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="224.0" y="1001.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="224.0" dy="0.0">communication</tspan></text>
+<path d="M344.8 984.9 L373.1 985.0 L373.8 1004.1 L343.6 1004.4 Z" fill="#b2f2bb" stroke="none"/>
+<path d="M342.3 984.7 C354.2 984.8 365.9 985.0 376.0 985.4 M342.4 985.6 C353.1 984.7 363.5 984.7 376.4 984.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M373.7 983.4 C373.8 992.0 374.0 999.4 374.2 1007.5 M373.9 983.3 C374.1 992.4 373.9 999.0 374.3 1006.6" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M374.8 1004.9 C365.3 1004.9 352.8 1005.2 343.2 1005.4 M374.4 1005.1 C363.7 1005.3 353.3 1004.7 342.4 1004.9" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M344.3 1006.7 C344.3 999.1 344.0 990.1 343.7 982.7 M343.7 1006.7 C343.9 997.7 344.1 989.8 344.5 983.4" fill="none" stroke="#1e1e1e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="384.0" y="1001.0" font-family="Virgil, Excalifont, 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="384.0" dy="0.0">memory bound</tspan></text>
+</svg>
